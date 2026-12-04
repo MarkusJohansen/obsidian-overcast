@@ -2,6 +2,8 @@
 
 A low-glare Obsidian theme for long reading sessions. It has a dark mode and a light mode, and neither one uses pure black or pure white.
 
+![Overcast in dark mode (left) and light mode (right)](preview.png)
+
 ## Why
 
 I made this theme because high-contrast dark themes, with bright white text on a black background, gave me eye strain. Most dark themes push contrast close to the maximum of 21:1. That is very legible, but on a dark background bright letters tend to *halate*: they seem to glow and blur at the edges, and after an hour your eyes feel it. Pure white backgrounds have the opposite problem and glare.
@@ -45,6 +47,10 @@ Two smaller details:
 The theme only sets CSS variables, plus a few small rules for text rendering. It doesn't override layout, so it should keep working through Obsidian updates.
 
 ## Install
+
+**From Obsidian:** Settings → Appearance → Themes → Manage, search for **Overcast**, then Install and use.
+
+**By hand:**
 
 1. Install [Inter](https://rsms.me/inter/). On macOS you can run `brew install --cask font-inter`. Without it, the theme falls back to the system sans-serif.
 2. Copy `manifest.json` and `theme.css` into `<your vault>/.obsidian/themes/Overcast/`.
